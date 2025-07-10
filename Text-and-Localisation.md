@@ -12,12 +12,16 @@ If a node does not auto-translate the contained text it must have the text value
 [More Information](https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html#converting-keys-to-text)
 
 C# example - 
-level.Text = Tr("LEVEL_5_NAME");
-status.Text = Tr($"GAME_STATUS_{statusIndex}");
+
+`level.Text = Tr("LEVEL_5_NAME");`
+
+`status.Text = Tr($"GAME_STATUS_{statusIndex}");`
 
 GdScript Example - 
-level.text = tr("LEVEL_5_NAME")
-status.text = tr("GAME_STATUS_%d" % status_index)
+
+`level.text = tr("LEVEL_5_NAME")`
+
+`status.text = tr("GAME_STATUS_%d" % status_index)`
 
 
 # References
