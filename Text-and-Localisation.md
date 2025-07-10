@@ -1,5 +1,5 @@
 # Text
-all text used in the game must be within the "Localisation/Hulligan - Localisation.csv" file, this file is easiest to edit through any spreadsheet program. [The CSV files must be saved with UTF-8 encoding without a byte order mark](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_translations.html#translation-format)
+all text used in the godot client for the game must be within the "Localisation/Hulligan - Localisation.csv" file, this file is easiest to edit through any spreadsheet program. [The CSV files must be saved with UTF-8 encoding without a byte order mark](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_translations.html#translation-format)
 
 # [Usage](https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html#converting-keys-to-text)
 Some controls, such as [Button](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button) and [Label](https://docs.godotengine.org/en/stable/classes/class_label.html#class-label), will automatically fetch a translation if their text matches a translation key. For example, if a label's text is "MAIN_SCREEN_GREETING1" and that key exists in the current translation, then the text will automatically be translated.
