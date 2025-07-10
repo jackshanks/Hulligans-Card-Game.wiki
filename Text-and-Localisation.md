@@ -22,5 +22,7 @@ status.text = tr("GAME_STATUS_%d" % status_index)
 
 # References
 https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html
+
 https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_translations.html
+
 https://docs.godotengine.org/en/stable/tutorials/i18n/locales.html
